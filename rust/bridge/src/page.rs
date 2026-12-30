@@ -36,6 +36,7 @@ mod list_moves;
 mod measurements;
 mod media_slots;
 mod projection;
+mod pin_plan;
 mod queries;
 mod pointer;
 mod row_ways;
